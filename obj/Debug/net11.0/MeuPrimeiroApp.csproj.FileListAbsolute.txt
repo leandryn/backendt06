@@ -1,0 +1,16 @@
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.exe
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.deps.json
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.runtimeconfig.json
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.runtimeconfig.dev.json
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.dll
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\bin\Debug\net11.0\MeuPrimeiroApp.pdb
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.AssemblyInfo.cs
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.dll
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\refint\MeuPrimeiroApp.dll
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.pdb
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrimeiroApp.genruntimeconfig.cache
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\ref\MeuPrimeiroApp.dll
+C:\Users\Admin\Documents\Backend Senai\MeuPrimeiroApp\obj\Debug\net11.0\MeuPrime.BB2475F3.Up2Date
